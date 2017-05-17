@@ -1,7 +1,7 @@
 # Initialization
 Before following the workflow following the below steps to initialize your environment.
 
-* Make sure you have downloaded GitKraken and Unreal Engine:
+Make sure you have downloaded GitKraken and Unreal Engine:
 https://www.gitkraken.com/
 https://www.unrealengine.com/
 
