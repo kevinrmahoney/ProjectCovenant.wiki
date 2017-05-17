@@ -1,4 +1,3 @@
-# Tools
 We will be using the following tools:
 * **[GitHub - Projects](https://github.com/RigelOrionBeta/ProjectCovenant/projects)** - Our GitHub page has a projects tab. This is where we will track the progress on our tasks.
 * **[GitKraken](https://www.gitkraken.com/)** - You are free to use whatever tool you'd like to perform git operations, this is the one most of us are using.
