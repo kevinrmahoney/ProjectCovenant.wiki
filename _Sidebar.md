@@ -1,7 +1,5 @@
-**Unreal Development**
-* GitHub setup
-* Unreal Editor setup
-* GitKraken setup
+**Game Development**
+* Developer setup
 * Learning resources
 
 **Project Covenant**
