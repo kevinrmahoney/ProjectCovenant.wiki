@@ -1,5 +1,8 @@
 **Unreal Development**
-* Unreal Editor and GitKraken Setup
+* GitHub setup
+* Unreal Editor setup
+* GitKraken setup
+* Learning resources
 
 **Project Covenant**
 * Game Overview
