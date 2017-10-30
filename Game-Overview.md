@@ -1,1 +1,6 @@
-# Game Overview
+# Story
+
+# Synopsis
+
+# Environment
+
