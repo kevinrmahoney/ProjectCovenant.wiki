@@ -4,9 +4,9 @@
 * [Learning resources](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Learning-resources)
 
 **Project Covenant**
-* Game Overview
-* Classes
-* Weapons
-* Maps
-* Resources
-* Crafting
+* [Game Overview](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Game-Overview)
+* [Classes](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Classes)
+* [Weapons](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Weapons)
+* [Maps](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Maps)
+* [Resources](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Resources)
+* [Crafting](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Crafting)
