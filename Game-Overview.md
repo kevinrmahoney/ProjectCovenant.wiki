@@ -1,4 +1,4 @@
-# Story (TEST)
+# Story
 
 # Synopsis
 
