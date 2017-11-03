@@ -45,12 +45,23 @@ Inhibits the movement of players and animals
 
 # Recon
 ## Role
+Gathers information to make informed decision. Best used at long range and to stealthly disrupt progress of enemy teams
 ## Weapons
+### Sniper Rifle (EM)
+Hitscan, mediom damage, long distance.
+### Silenced SMG (Proj)
 ## Tools
+### Exosuit 
+Enhance movement capabilities
+### Drone
+Used for scouting
+### EMP Bomb
+Disrupts electrical equipment
 ## Abilities
-### Tracking
-Can see footprints of wildlife and players.
-### Weak Spot Marks
-Adds spot that can be shot for more damage.
+### Hack
+Hack into equipment to use their abilities
+### Scanner
+Scan players' inventories and vitals
 ## Passive
-Gathers more resources from dead wildlife and players
+### Low HP glow red
+### Bonus damage agaist unarmored and unshielded enemies.
