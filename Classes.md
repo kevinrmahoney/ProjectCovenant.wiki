@@ -9,7 +9,7 @@
 ## Role
 Provides team support through craftable equipment and upgrades. 
 ## Weapons
-### Carbie Gauss Rifle (Plasma)
+### Carbine Gauss Rifle (Plasma)
 * Large recoil
 * Heavy damage
 * Slow
