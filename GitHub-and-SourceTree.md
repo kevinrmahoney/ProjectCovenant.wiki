@@ -1,5 +1,6 @@
 # Setup
 ## Create your accounts 
+
 Create an account at http://www.github.com and https://id.atlassian.com/signup
 
 These will be your GitHub and Atlassian accounts, which are necessary for maintaining our code repository.
@@ -16,4 +17,4 @@ Download SourceTree here. This is a GUI for Git, which allows you to manage the 
 
 https://www.sourcetreeapp.com/
 
-## 
+## Setup
