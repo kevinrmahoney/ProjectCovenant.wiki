@@ -24,13 +24,17 @@ They were given two options: be the last team alive, or find all three peices of
 
 The game pits 10 teams of 5 players against each other in a competitive, resource-based, objective shooter. 
 
-At the start of the match all players are launched from a large orbiting alien spacecraft in individual escape pods. The escape pods are on-route to an island can be used to land the player safely on any part of the map. There are two ways to win: eliminate every other team, or escape off the planet. On the map are three peices of a transmitter, that when assembled, can call down a spacecraft that will allow a team to escape the planet and win. Players must work together with their respective teams in order to
+At the start of the match all players are launched from a large orbiting alien spacecraft in individual escape pods. The escape pods are on-route to an island can be used to land the player safely on any part of the map. There are two ways to win: eliminate every other team, or escape off the planet. On the map are three peices of a transmitter, that when assembled, can call down a spacecraft that will allow a team to escape the planet and win. 
 
-must gather resources - metal, gas and organic material - in order to craft weapons, vehicles, bodies and structures.
+Players must work together with their respective teams and use their specific roles in order to gather resources, craft new items and upgrades, and fight other players. The transmitter peices (including when it is assembled) can be tracked by players at all times. Players must develop strategies to decide what time is best to capture the three peices and how to survive until the spacecraft lands and brings them to safety.
 
-Weapons will be used to kill other players to obtain experience and slow down their progress. They will also be used to kill the local wildlife for protection or buffs. Players and wildlife provide organic material, which can be used for crafting. Vehicles can be used to traverse the map more quickly or to provide heavy firepower. Organic material can be used to craft bodies, which are stored on the space ship. When a player dies, they can respawn into a body in the space ship. Structures are used to defend points of interest, especially once a team has all necessary components to lift off the planet.
+Gathering resources and killing enemy players grants experience which players can use to upgrade their characters. Each item of the transmitter, when held, grants players a bonus to compensate for their position being constantly tracked. 
 
-There is only instance of a functioning engine, navigation system and fuel on the map. In order to begin lift off, your team must have control of a ship with all three of these installed - this can be your ship or a ship you have captured. A ship can be captured by going to its main control panel and taking control of it through a user interface, which takes 10 seconds of uninterrupted concentration. Once you have installed these three components, you initiate a countdown. Every player on the map is alerted of this and the team that initiated the countdown must now defend their space ship from intruders. When the countdown reaches zero seconds, the doors to the ship are closed, and lift off is initiated. The game at this point ends in a deathmatch with a time limit. The last team standing is declared the victor.
+Resources and limited so players must fend off other players who wish to gather the same resource or against players who are hunting other players. 
+
+Wildlife can be found in concentrated areas and grant a range of resources based on their toughness and deadliness. 
+
+Players can use resources to craft new lives for deceased players, although it is expensive. 
 
 # Environment
 
