@@ -12,7 +12,7 @@ After signing the Peace Covenant the humans were shocked to find that the alien 
 
 The aliens mentioned to the humans a recent mining operation on a small island on one of the planets. The aliens found these resources scattered throughout the island but were entangled within a delicate ecosystem of sentient wildlife and flora. They managed to create both mining and agricultural operations while respecting the natural habitat of the sentient creatures through their non-lethal technology.
  
-The humans desired to obtain this material, but despite their best efforts to bring peace within their own race the aliens refused to share the materials with the humans until they entirely dismantled their military. After many heated arguments, the the humans gave up and launched a sudden and unprevoked attack on the small island in order to quickly harness the material since they already were taught how to manipulate it.
+The humans desired to obtain this material, but despite their best efforts to bring peace within their own race the aliens refused to share the materials with the humans until they entirely dismantled their military. After many heated arguments, the humans gave up and launched a sudden and unprevoked attack on the small island in order to quickly harness the material since they already were taught how to manipulate it.
 
 The humans quickly invaded the island but failed to gather any resources before the aliens discovered their effort and managed to incapacitate them through non-violent measures. Although their non-violent defensive measures were effective, the military response from the humans resulted in many casualties for the aliens - including many young aliens living on the island.
 
