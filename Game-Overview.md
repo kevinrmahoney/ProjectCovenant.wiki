@@ -1,8 +1,6 @@
 # Story
 
-=========
 VERSION 1
-=========
 
 It is the year 2645 and humans have achieved intergalactic space travel. Humans have been colonizing planets for centuries at this point but never made contact with an alien race. Their orbital telescopes one day picked up signals from a star system. 
 
@@ -21,15 +19,6 @@ The humans quickly invaded the island but failed to gather any resources before 
 For their punishment of breaking the Peace Covenant the aliens would force the humans to relive their mistake over and over by turning the island into an arena where the humans were told to do the thing they do best - kill.
 
 They were given two options: be the last team alive, or find all three peices of the transmitter to call down a spacecraft that would carry one team away to safety.
-
-=========
-Version 2
-=========
-
-It is the year 2645 and humans have achieved intergalactic space travel. Humans have been colonizing planets for centuries at this point but never made contact with an alien race. Their orbital telescopes one day picked up signals from a star system. 
-
-
-
 
 # Gameplay
 
