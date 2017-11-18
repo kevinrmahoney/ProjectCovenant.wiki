@@ -22,7 +22,7 @@ Open SourceTree and ignore or click no to all popups. Go to File > Clone/New and
 
 **NOTE** If you have Multi-Factor Authentication (MFA) enabled on GitHub, you might have to turn this off before performing these steps. Go to GitHub, under your profile, then the Security section, disable MFA.
 
-If you have set up your account correctly and you have the appropriate permissions, you should be able to see the ProjectCovenant repository. Select the repository and click "Clone". Select where you would like to copy the repository on your local disk, then hit the "Clone" button.
+If you have set up your account correctly and you have the appropriate permissions, you should be able to see the ProjectCovenant repository. Click the repository and then click "Clone". Select where you would like to copy the repository on your local disk, then hit the "Clone" button.
 
 ## Download Unreal
 
