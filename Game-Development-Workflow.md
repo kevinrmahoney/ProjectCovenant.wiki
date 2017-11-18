@@ -1,15 +1,3 @@
-# Initialization
-Before following the workflow following the below steps to initialize your environment.
-
-Make sure you have downloaded GitKraken and Unreal Engine:
-https://www.gitkraken.com/
-https://www.unrealengine.com/
-
-1.  **Clone** | After signing in, go to File > Clone Repo. In the popup and on the left, click "Clone", then "GitHub.com", then find "ProjectCovenant". Browse for a place to put this (I recommend NOT on your SSD) then click "Clone the repo!". This will download the files from GitHub to your local machine (this is called cloning, and you should only have to do this once).
-2.  **Download Unreal Engine** | Download the Unreal Engine from the Epic Games launcher.
-3.  **Launch Unreal Engine** | Launch the engine. You will use the Unreal Editor to open the project you just downloaded. A window will come up, and ProjectCovenant may be there depending on if Unreal was able to automatically find the project files. If not, hit the "Browse" button on the bottom right and find the root folder from step 1.
-4. **Launch Project** | As a test, attempt to launch the project.
-
 # Workflow
 
 Follow the workflow below to edit the project itself. It's important that you try to follow these steps as it attempts to minimize compatibility issues and promotes organization.
