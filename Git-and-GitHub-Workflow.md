@@ -24,7 +24,7 @@ Afterwards, you can delete the stash by right clicking on the stash and click "D
 
 This creates a branch in your local repository. Now you need to Push your new branch into the online repository.
 
-2. **Push** | You should push your branch to the online repository by simply clicking Push in SourceTree. 
+2. **Push Branch** | You should push your branch to the online repository by simply clicking Push in SourceTree. 
 
 ![Pushing](https://i.gyazo.com/f00221bb69d7b21f26815e1f658ef722.gif)
 
@@ -34,9 +34,9 @@ If you head over to the GitHub repository, you can confirm this was successfully
 
 At this point there will be no difference between master and your new branch. The differences will come after we make Commits.
 
-2. **Commit** | Begin implementing your feature. If you want to add files, make sure they are added in the folder structure created when you first created the project. I recommend putting all assets in a folder in the "ProjectCovenant/Content" folder (ex. put your footsteps audio file in ProjectCovenant/Content/Audio/foosteps.wav). Commit often. Commit by clicking the "// WIP" Line in the main window. This brings up a panel on the right, showing the files you've edited. Click "Stage all changes", and write a short description on the bottom of the changes you've made to the branch thus far. Click the "Stage files/changes to commit" button to commit the changes to your local branch.
+2. **Commit** | TODO
 
-3. **Push** | To save or share your work, feel free to push your changes to remote. This will not affect the main branch of development (master). It's important to remember that any changes you make are not automatically sent to the central repository on GitHub (called "origin" in GitKraken). This is so that we can always ensure GitHub's master branch represents a functioning game that doesn't have errors and minimal bugs. Click the "Push" button near the top, then "Submit" to push your local branch to remote. It should now show up on the GitHub page and under the "REMOTE" tab in GitKraken.
+3. **Push Commits** | TODO
 
 4. **Pull Request** | Once you are satisfied with your implementation and its been tested thoroughly and the final changes pushed to the remote branch, you can submit a pull request. Go to the GitHub repo and then "Branches". Click on "New pull request" on your branch and click "Create pull request".
 
