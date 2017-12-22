@@ -1,7 +1,3 @@
-# IMPORTANT
-
-This guide is outdated and pertains to GitKraken, we are using SourceTree. Please wait for an updated guide using SourceTree. Although the terminology is similar between the two, there may be small differences. Use this guide understanding that until it is updated.
-
 # Workflow
 
 Follow the workflow below to edit the project itself. It's important that you try to follow these steps as it attempts to minimize compatibility issues and promotes organization.
