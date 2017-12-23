@@ -34,9 +34,15 @@ If you head over to the GitHub repository, you can confirm this was successfully
 
 At this point there will be no difference between master and your new branch. The differences will come after we make Commits.
 
-2. **Commit** | TODO
+2. **Commit** | First, you need to stage your changes. Depending on the size of the files, this may take some time. The program will look unresponsive during this time. Be patient while its staging the files and don't close the program until the files are staged. If you are dealing with large files above 1MB, you may want to stage the files one by one.
 
-3. **Push Commits** | TODO
+![Staging your changes](https://i.gyazo.com/d01c2a1761f787fd31be5fc01f53fd0d.gif)
+
+Once files are staged, write a summary of the changes in the box below, and hit "Commit".
+
+![Committing your changes](https://i.gyazo.com/9a757e96ad99b48f8e96609c3818e06f.gif)
+
+3. **Push Commits** | To push your commits from your local repository to the GitHub repository, perform the same steps as were done in the "Push Branch" step above. This time, you will be pushing a commit. Do this often to save your progress online.
 
 4. **Pull Request** | Once you are satisfied with your implementation and its been tested thoroughly and the final changes pushed to the remote branch, you can submit a pull request. Go to the GitHub repo and then "Branches". Click on "New pull request" on your branch and click "Create pull request".
 
