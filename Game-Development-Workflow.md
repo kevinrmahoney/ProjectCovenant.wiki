@@ -44,6 +44,8 @@ Once files are staged, write a summary of the changes in the box below, and hit 
 
 3. **Push Commits** | To push your commits from your local repository to the GitHub repository, perform the same steps as were done in the "Push Branch" step above. This time, you will be pushing a commit. Do this often to save your progress online.
 
+![Push your commits](https://i.gyazo.com/1ca63ce671d069370f8e535b8057560e.gif)
+
 4. **Pull Request** | Once you are satisfied with your implementation and its been tested thoroughly and the final changes pushed to the remote branch, you can submit a pull request. Go to the GitHub repo and then "Branches". Click on "New pull request" on your branch and click "Create pull request".
 
 5. **Merge** | It is recommended that someone else review the changes before merging. Merging refers to applying the changes you made in your branch to the master branch. There may be conflicts that need to be sorted out before merging, such as if someone edited the same file you did in another branch. Resolve any conflicts. To perform the merge, click "Pull requests" from the GitHub repo, click on the pull request, then click the green buttons until they go away. Once the Merge is successful, you can also delete the Branch by clicking the Delete button for that Branch.
