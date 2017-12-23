@@ -24,7 +24,7 @@ Afterwards, you can delete the stash by right clicking on the stash and click "D
 
 This creates a branch in your local repository. Now you need to Push your new branch into the online repository.
 
-3. **Push Branch** | You should push your branch to the online repository by simply clicking Push in SourceTree. 
+3. **Push** | You should push your branch to the online repository by simply clicking Push in SourceTree. 
 
 ![Pushing](https://i.gyazo.com/f00221bb69d7b21f26815e1f658ef722.gif)
 
@@ -42,12 +42,14 @@ Once files are staged, write a summary of the changes in the box below, and hit 
 
 ![Committing your changes](https://i.gyazo.com/9a757e96ad99b48f8e96609c3818e06f.gif)
 
-5. **Push Commits** | To push your commits from your local repository to the GitHub repository, perform the same steps as were done in the "Push Branch" step above. This time, you will be pushing a commit. Do this often to save your progress online.
+5. **Push** | To push your commits from your local repository to the GitHub repository, perform the same steps as were done in the "Push Branch" step above. This time, you will be pushing a commit. Do this often to save your progress online.
 
 ![Push your commits](https://i.gyazo.com/1ca63ce671d069370f8e535b8057560e.gif)
+
+Perform Commits and Push (steps 4 and 5) them as you make progress. Once you feel you are done with this part of your work, you can proceed to the next step to begin the process of adding it to the master branch.
 
 6. **Pull Request** | Once you are satisfied with your implementation and its been tested thoroughly and the final changes pushed to the remote branch, you can submit a pull request. Go to the GitHub repo and then "Branches". Click on "New pull request" on your branch and click "Create pull request".
 
 7. **Merge** | It is recommended that someone else review the changes before merging. Merging refers to applying the changes you made in your branch to the master branch. There may be conflicts that need to be sorted out before merging, such as if someone edited the same file you did in another branch. Resolve any conflicts. To perform the merge, click "Pull requests" from the GitHub repo, click on the pull request, then click the green buttons until they go away. Once the Merge is successful, you can also delete the Branch by clicking the Delete button for that Branch.
 
-8. **Delete** | To keep the repository clean, delete the local branch by right clicking it in SourceTree and clicking "Delete". 
+8. **Delete** | To keep your local repository clean, delete the local branch by right clicking it in SourceTree and clicking "Delete". Make sure you have switched back to the master branch before doing this (double click on master), or you will get an error. You cannot delete a branch that you currently using.
