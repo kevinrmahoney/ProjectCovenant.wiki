@@ -18,13 +18,13 @@ Or if you have many changes you'd like to overwrite, you can Stash them:
 
 Afterwards, you can delete the stash by right clicking on the stash and click "Delete Stash...".
 
-1. **Branch** | To Branch from master, make sure you have the master branch selected on the left side, and click "Branch". Type the name of the branch (one word description of what you're doing in that branch) and hit enter.
+2. **Branch** | To Branch from master, make sure you have the master branch selected on the left side, and click "Branch". Type the name of the branch (one word description of what you're doing in that branch) and hit enter.
 
 ![Branching](https://i.gyazo.com/713dbe72eacd736a18b1a5dde4570993.gif)
 
 This creates a branch in your local repository. Now you need to Push your new branch into the online repository.
 
-2. **Push Branch** | You should push your branch to the online repository by simply clicking Push in SourceTree. 
+3. **Push Branch** | You should push your branch to the online repository by simply clicking Push in SourceTree. 
 
 ![Pushing](https://i.gyazo.com/f00221bb69d7b21f26815e1f658ef722.gif)
 
@@ -34,7 +34,7 @@ If you head over to the GitHub repository, you can confirm this was successfully
 
 At this point there will be no difference between master and your new branch. The differences will come after we make Commits.
 
-2. **Commit** | First, you need to stage your changes. Depending on the size of the files, this may take some time. The program will look unresponsive during this time. Be patient while its staging the files and don't close the program until the files are staged. If you are dealing with large files above 1MB, you may want to stage the files one by one.
+4. **Commit** | First, you need to stage your changes. Depending on the size of the files, this may take some time. The program will look unresponsive during this time. Be patient while its staging the files and don't close the program until the files are staged. If you are dealing with large files above 1MB, you may want to stage the files one by one.
 
 ![Staging your changes](https://i.gyazo.com/d01c2a1761f787fd31be5fc01f53fd0d.gif)
 
@@ -42,12 +42,12 @@ Once files are staged, write a summary of the changes in the box below, and hit 
 
 ![Committing your changes](https://i.gyazo.com/9a757e96ad99b48f8e96609c3818e06f.gif)
 
-3. **Push Commits** | To push your commits from your local repository to the GitHub repository, perform the same steps as were done in the "Push Branch" step above. This time, you will be pushing a commit. Do this often to save your progress online.
+5. **Push Commits** | To push your commits from your local repository to the GitHub repository, perform the same steps as were done in the "Push Branch" step above. This time, you will be pushing a commit. Do this often to save your progress online.
 
 ![Push your commits](https://i.gyazo.com/1ca63ce671d069370f8e535b8057560e.gif)
 
-4. **Pull Request** | Once you are satisfied with your implementation and its been tested thoroughly and the final changes pushed to the remote branch, you can submit a pull request. Go to the GitHub repo and then "Branches". Click on "New pull request" on your branch and click "Create pull request".
+6. **Pull Request** | Once you are satisfied with your implementation and its been tested thoroughly and the final changes pushed to the remote branch, you can submit a pull request. Go to the GitHub repo and then "Branches". Click on "New pull request" on your branch and click "Create pull request".
 
-5. **Merge** | It is recommended that someone else review the changes before merging. Merging refers to applying the changes you made in your branch to the master branch. There may be conflicts that need to be sorted out before merging, such as if someone edited the same file you did in another branch. Resolve any conflicts. To perform the merge, click "Pull requests" from the GitHub repo, click on the pull request, then click the green buttons until they go away. Once the Merge is successful, you can also delete the Branch by clicking the Delete button for that Branch.
+7. **Merge** | It is recommended that someone else review the changes before merging. Merging refers to applying the changes you made in your branch to the master branch. There may be conflicts that need to be sorted out before merging, such as if someone edited the same file you did in another branch. Resolve any conflicts. To perform the merge, click "Pull requests" from the GitHub repo, click on the pull request, then click the green buttons until they go away. Once the Merge is successful, you can also delete the Branch by clicking the Delete button for that Branch.
 
-6. **Delete** | To keep the repository clean, delete the local branch by right clicking it in SourceTree and clicking "Delete". 
+8. **Delete** | To keep the repository clean, delete the local branch by right clicking it in SourceTree and clicking "Delete". 
