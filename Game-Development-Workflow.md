@@ -50,6 +50,12 @@ Perform Commits and Push (steps 4 and 5) them as you make progress. Once you fee
 
 6. **Pull Request** | Once you are satisfied with your implementation and its been tested thoroughly and the final changes pushed to the remote branch, you can submit a pull request. Go to the GitHub repo and then "Branches". Click on "New pull request" on your branch and click "Create pull request".
 
+![Create a pull request](https://i.gyazo.com/d8742ee001db5b83284f3cc5a574d5d0.gif)
+
 7. **Merge** | It is recommended that someone else review the changes before merging. Merging refers to applying the changes you made in your branch to the master branch. There may be conflicts that need to be sorted out before merging, such as if someone edited the same file you did in another branch. Resolve any conflicts. To perform the merge, click "Pull requests" from the GitHub repo, click on the pull request, then click the green buttons until they go away. Once the Merge is successful, you can also delete the Branch by clicking the Delete button for that Branch.
 
+![Merge your branch](https://i.gyazo.com/e8750324fbb340a010a770efba55adab.gif)
+
 8. **Delete** | To keep your local repository clean, delete the local branch by right clicking it in SourceTree and clicking "Delete". Make sure you have switched back to the master branch before doing this (double click on master), or you will get an error. You cannot delete a branch that you currently using.
+
+![Delete your branch](https://i.gyazo.com/6d6b476192189ca065aa739faaf1a8c5.gif)
