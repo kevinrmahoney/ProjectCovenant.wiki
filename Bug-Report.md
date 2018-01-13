@@ -15,3 +15,5 @@ Attach a the log associated with that crash if possible.
 Assign it to the person/persons who might be able to fix the bug.
 
 ![Assign to the appropriate team](https://i.gyazo.com/085cf142a1724dba8766bf168fed0cc3.gif)
+
+Click "Submit Issue" and you're done.
