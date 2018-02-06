@@ -8,11 +8,11 @@ Characters have three health pools to rely on in order to survive: *Health, Shie
 
 *Health*
 
--Primary pool which when reduced to zero, causes character death
+- Primary pool which when reduced to zero, causes character death
 
 - Cannot be upgraded 
 
-- Slow natural regeneration
+- Slow regeneration
 
 - Healed with consumables
 
@@ -26,7 +26,7 @@ Characters have three health pools to rely on in order to survive: *Health, Shie
 
 - Movement speed not effected
 
-- Rapid natural regeneration
+- Rapid regeneration
 
 - Consumables cannot regenerate shield
 
@@ -39,7 +39,7 @@ Characters have three health pools to rely on in order to survive: *Health, Shie
 
 - Upgradeable in size
 
-- Upgrades cause a slight redcution in movement speed
+- Movement speed effected
 
 - Repaired by consumables
 
