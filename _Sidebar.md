@@ -7,6 +7,7 @@
 
 **Project Covenant**
 * [Game Overview](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Game-Overview)
+* [Combat](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Combat)
 * [Classes](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Classes)
 * [Weapons](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Weapons)
 * [Maps](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Maps)
