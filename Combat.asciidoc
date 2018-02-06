@@ -1,1 +1,29 @@
 *Combat*
+
+Combat in this game is meant to be both tactical and arcade-style in the sense that players have options to upgrade their weapons and armor in meaningful and game-changing ways, while still needing to rely on arcade-style quick reactions in order to best utilize their weapons and abilities. 
+
+*Health*
+
+Characters have three health pools to rely on in order to survive: *Health, Shield, and Armor.*
+
+*Health*
+- Primary pool which when reduced to zero, causes character death.
+- Cannot be upgraded 
+- Slow natural regeneration
+- Healed with consumables
+- Visible and audible blood type hit effect
+
+*Shield* 
+-Secondary pool 
+- Upgradeable size
+- Movement speed not effected
+- Rapid natural regeneration
+- Consumables cannot regenerate shield
+- Visible and audible shield type hit effect
+
+*Armor* 
+- Tertiary pool 
+- Upgradeable in size
+- Upgrades cause a slight redcution in movement speed
+- Repaired by consumables
+- Visible and audible armor type hit effect
