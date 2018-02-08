@@ -33,7 +33,6 @@ Provides team support through craftable equipment and upgrades.
 * Heavy damage
 * Slow
 ## Tools
-### Jetpack
 ### Repair Tool
 ## Abilities
 ## Passive
