@@ -2,6 +2,8 @@
 
 Combat in this game is meant to be both tactical and arcade-style in the sense that players have options to upgrade their weapons and armor in meaningful and game-changing ways, while still needing to rely on arcade-style quick reactions in order to best utilize their weapons and abilities. 
 
+Characters can be killed relatively quickly with well placed shots and teamwork, but teamfights are meant to last long enough to allow players time to communciate and make quick tactical desicions.
+
 ## *Character Health*
 
 Characters have three health pools to rely on in order to survive: *Health, Shield, and Armor.*
