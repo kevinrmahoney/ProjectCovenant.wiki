@@ -1,5 +1,6 @@
 # Soldier
 ## Role
+
 ## Weapons
 ## Tools
 ## Abilities
