@@ -1,12 +1,12 @@
-*Combat*
+## *Combat*
 
 Combat in this game is meant to be both tactical and arcade-style in the sense that players have options to upgrade their weapons and armor in meaningful and game-changing ways, while still needing to rely on arcade-style quick reactions in order to best utilize their weapons and abilities. 
 
-*Health*
+## *Character Health*
 
 Characters have three health pools to rely on in order to survive: *Health, Shield, and Armor.*
 
-*Health*
+## *HP*
 
 - Primary pool which when reduced to zero, causes character death
 
@@ -18,7 +18,7 @@ Characters have three health pools to rely on in order to survive: *Health, Shie
 
 - Visible and audible blood type hit effect
 
-*Shield* 
+## *Shield* 
 
 - Secondary pool 
 
@@ -33,7 +33,7 @@ Characters have three health pools to rely on in order to survive: *Health, Shie
 - Visible and audible shield type hit effect
 
 
-*Armor* 
+## *Armor* 
 
 - Tertiary pool 
 
