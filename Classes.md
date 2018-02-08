@@ -1,12 +1,30 @@
 # Soldier
 ## Role
 
+- Primary sustained damage dealer
+
+- Some aoe abilities
+
+- Best a medium and close range
+
 ## Weapons
+
+- Light Machine Guns
+
+- Assault rifles 
+
+- Shotguns
+
 ## Tools
+
+- 
+
 ## Abilities
+
 ## Passive
 
 # Engineer
+
 ## Role
 Provides team support through craftable equipment and upgrades. 
 ## Weapons
