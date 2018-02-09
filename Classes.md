@@ -23,6 +23,7 @@
 
 ### Role
 - Provides team support through craftable equipment and upgrades
+- Forces enemy to reposition or helps provide cover for teammates
  
 ### Weapons
 - Carbine Gauss Rifle (Plasma)
@@ -61,6 +62,7 @@
 ### Role
 - Gathers information to make informed decision
 - Best used at long range and to stealthly disrupt progress of enemy teams
+- During teamfights tries to single out targets and get picks
 
 ### Weapons
 - Sniper Rifle (EM)
