@@ -20,7 +20,7 @@
 ### Passive
 - 
 
-# Scientist/Engineer (Team Support/Enemy Disruption)
+# Scientist (Team Support/Enemy Disruption)
 
 ### Role
 - Provides team support through craftable equipment and upgrades
