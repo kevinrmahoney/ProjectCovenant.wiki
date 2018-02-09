@@ -1,10 +1,10 @@
-## *Combat*
+# *Combat*
 
 Combat in this game is meant to be both tactical and arcade-style in the sense that players have options to upgrade their weapons and armor in meaningful and game-changing ways, while still needing to rely on arcade-style quick reactions in order to best utilize their weapons and abilities. 
 
 Characters can be killed relatively quickly with well placed shots and teamwork, but teamfights are meant to last long enough to allow players time to communciate and make quick tactical desicions.
 
-## *Character Health*
+# *Character Health*
 
 Characters have three health pools to rely on in order to survive: *HP, Shield, and Armor.*
 
@@ -33,3 +33,9 @@ Characters have three health pools to rely on in order to survive: *HP, Shield, 
 - Movement speed effected
 - Repaired by consumables
 - Visible and audible armor type hit effect
+
+#Death
+
+- Upon death characters will drop all their weapons and armor and will give the killer a lot amount of experience points
+- Players can be respawned if a teammate uses a consumable that can be crafted using in-game resources
+- Weapons and armor can be salvaged for raw material
