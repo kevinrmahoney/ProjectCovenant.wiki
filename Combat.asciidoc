@@ -34,7 +34,7 @@ Characters have three health pools to rely on in order to survive: *HP, Shield, 
 - Repaired by consumables
 - Visible and audible armor type hit effect
 
-#Death
+# Death
 
 - Upon death characters will drop all their weapons and armor and will give the killer a lot amount of experience points
 - Players can be respawned if a teammate uses a consumable that can be crafted using in-game resources
