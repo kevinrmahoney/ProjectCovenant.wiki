@@ -1,6 +1,7 @@
-# Soldier
+# Soldier (DPS or Tank)
 
 ### Role
+
 - Primary sustained damage dealer
 - Some aoe abilities
 - Best a medium and close range
@@ -19,7 +20,7 @@
 ### Passive
 - 
 
-# Scientist/Engineer
+# Scientist/Engineer (Team Support/Enemy Disruption)
 
 ### Role
 - Provides team support through craftable equipment and upgrades
@@ -37,7 +38,7 @@
 
 ### Passive
 
-# Hunter
+# Hunter (Close Gaps/Lay Traps)
 
 ### Role
 - Focus on tracking players/items/resources
@@ -57,7 +58,7 @@
 ### Passive
 -
 
-# Recon
+# Recon (Information/Assassination)
 
 ### Role
 - Gathers information to make informed decision
