@@ -8,41 +8,28 @@ Characters can be killed relatively quickly with well placed shots and teamwork,
 
 Characters have three health pools to rely on in order to survive: *HP, Shield, and Armor.*
 
-## *HP*
+### *HP*
 
 - Primary pool which when reduced to zero, causes character death
-
 - Cannot be upgraded 
-
 - Slow regeneration
-
 - Healed with consumables
-
 - Visible and audible blood type hit effect
 
-## *Shield* 
+### *Shield* 
 
 - Secondary pool 
-
 - Upgradeable size
-
 - Movement speed not effected
-
 - Rapid regeneration
-
 - Consumables cannot regenerate shield
-
 - Visible and audible shield type hit effect
 
 
-## *Armor* 
+### *Armor* 
 
 - Tertiary pool 
-
 - Upgradeable in size
-
 - Movement speed effected
-
 - Repaired by consumables
-
 - Visible and audible armor type hit effect
