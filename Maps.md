@@ -4,7 +4,7 @@
 - Blue calm ocean, rivers and waterfalls
 
 ### Iconic Features
-- Volcano Center - giant weapon
+- Volcano Center - alien energy generation device
 
 ### Weather
 - Daytime, Calm
@@ -31,3 +31,15 @@
 
 ### Weather
 - Night, Foggy
+
+
+# Planet 4
+### Landscape
+- Sci Fi City that has been attacked
+- White and chrome buildings, green trees
+
+### Iconic Features
+- City with waterfalls 
+
+### Weather
+- Daytime, clear
