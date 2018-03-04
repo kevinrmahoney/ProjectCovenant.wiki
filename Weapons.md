@@ -1,9 +1,9 @@
-# Soldier
+# Laser
 
-# Engineer
+# Bullet
 
-# Scientist
+# Plasma
 
-# Hunter
+# Rocket Launcher
 
-# Recon
+# Grenade
