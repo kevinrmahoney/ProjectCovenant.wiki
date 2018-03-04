@@ -4,7 +4,8 @@
 - Blue calm ocean, rivers and waterfalls
 
 ### Iconic Features
-- Volcano Center - alien energy generation device
+- Volcano alien energy generation device
+- Crater for resources
 
 ### Weather
 - Daytime, Calm
