@@ -13,7 +13,7 @@
 # Planet 2
 ### Landscape
 - Green jungle and swamp terrain
-- Blue calm ocean, rivers and waterfalls
+- Blue calm lakes, rivers and waterfalls
 
 ### Iconic Features
 - Material Resource Mines
