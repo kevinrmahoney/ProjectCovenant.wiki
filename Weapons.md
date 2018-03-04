@@ -1,5 +1,11 @@
 # Laser
 
+## Railgun
+
+## Shotgun
+
+## Lightning Gun
+
 # Bullet
 
 # Plasma
