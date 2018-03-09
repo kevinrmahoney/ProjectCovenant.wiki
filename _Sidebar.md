@@ -4,6 +4,7 @@
 * [Workflow](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Game-Development-Workflow)
 * [Learning resources](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Learning-resources)
 * [Bug Report](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Bug-Report)
+* [Builds](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Builds)
 
 **Project Covenant**
 * [Game Overview](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Game-Overview)
