@@ -38,7 +38,7 @@ A Collection of Theories for Creating a Competitive and Fun Multiplayer Game
 **What this means:**
 - Don't make progression just simply 'everything gets stronger' 
 - Making players decide between two completely different options can result in more interesting gameplay
-- Unlocking a new ability or receiving a new piece of equipment that is vastly superior to the current one should require something from the player to be spent or some type of obstacle to be overcomed
+- Unlocking a new ability or receiving a new piece of equipment that is vastly superior to the current one should require something from the player to be spent or some type of obstacle to be overcome
 
 **Example of Good:** 
 - Choosing between a sniper rifle and a shotgun which requires completely different playstyles
