@@ -125,7 +125,7 @@ A Collection of Theories for Creating a Competitive and Fun Multiplayer Game
 - A photorealistic environment that has 3 trees and 1 rock is not as interesting or fun as a cartoon-looking enviornment with a lush forest
 
 **Example of Good:**
-- Fornite has many objects that vary in size, shape, and color, are interactable, and an dense formations
+- Fornite has many objects that vary in size, shape, and color, are interactable, and occur in dense formations
 
 **Example of Bad:**
 - PUBG has low object density and lack variety
