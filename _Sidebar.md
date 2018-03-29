@@ -5,7 +5,7 @@
 * [Learning resources](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Learning-resources)
 * [Bug Report](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Bug-Report)
 * [Builds](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Builds)
-* [FGame Design Theories](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/GameDesignTheories)
+* [Game Design Theories](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/GameDesignTheories)
 
 **Project Covenant**
 * [Game Overview](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Game-Overview)
