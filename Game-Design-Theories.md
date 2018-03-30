@@ -18,7 +18,7 @@ A Collection of Theories for Creating a Competitive and Fun Multiplayer Game
 - In battle royale games you can win by litterally sitting on a toilet in the correct RNG place without every killing a single enemy.
 - Battle Royale kills are often high risk/low reward situations
 
-### 2) The game mechanics that you use to interact with other players should be fun to use and fun to play against.
+### 2) The game mechanics that you use to interact with other players should be fun to use and interesting to play against.
 
 **What this means:**
 - Losing in a situation where you had no ability to react is not fun or interesting and encourages bad player behavior (ex: camping behind indestructable objects)
