@@ -76,6 +76,7 @@
 ### Abilities
 - Hacking
 - Scanner
+- Invisibility (causes the user's screen to become blurry for balance)
 
 ### Passive
 - Low HP glow red
