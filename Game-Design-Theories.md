@@ -130,3 +130,17 @@ A Collection of Theories for Creating a Competitive and Fun Multiplayer Game
 **Example of Bad:**
 - PUBG has low object density and lack variety
 
+### 3) The landscape and environnment should follow rules that are consistent with the game lore.
+
+**What this means:**
+- Create 'rules' that your landscape design must follow in order to be consistent (all foliage is based on X shape or color)
+- Don't use stereotypes for art style when you could create something unique that fits your lore
+- The landscape should be consisent with the world it belongs in
+
+**Example of Good:**
+- Overwatch characters belonging to a Heroes and Villans theme in a futuristic Earth setting
+- DOTA heroes are persistent with Warcraft lore
+- In Halo you can look up and see that you are on a halo in space
+
+**Example of Bad:**
+- PUBG and Fortnite maps make no sense in terms of landscape design
