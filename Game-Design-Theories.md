@@ -130,7 +130,7 @@ A Collection of Theories for Creating a Competitive and Fun Multiplayer Game
 **Example of Bad:**
 - PUBG has low object density and lack variety
 
-### 3) The landscape and environnment should follow rules that are consistent with the game lore.
+### 4) The landscape and environnment should follow rules that are consistent with the game lore.
 
 **What this means:**
 - Create 'rules' that your landscape design must follow in order to be consistent (all foliage is based on X shape or color)
