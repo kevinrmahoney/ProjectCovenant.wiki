@@ -15,7 +15,7 @@ A Collection of Theories for Creating a Competitive and Fun Multiplayer Game
 - In MOBAs kills grant experience and gold that make your character stronger which helps you win the game quicker
 
 **Example of Bad:** 
-- In battle royale games you can win by litterally sitting on a toilet in the correct RNG place without every killing a single enemy.
+- In battle royale games you can win by litterally sitting on a toilet in the correct RNG place without ever killing a single enemy.
 - Battle Royale kills are often high risk/low reward situations
 
 ### 2) The game mechanics that you use to interact with other players should be fun to use and interesting to play against.
