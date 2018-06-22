@@ -12,6 +12,7 @@
 * [Combat](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Combat)
 * [Classes](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Classes)
 * [Weapons](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Weapons)
+* [Abilities](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Skills)
 * [Maps](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Maps)
 * [Resources](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Resources)
 * [Crafting](https://github.com/RigelOrionBeta/ProjectCovenant/wiki/Crafting)
