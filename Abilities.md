@@ -1,4 +1,4 @@
-Put ideas for skills here.
+Put ideas for abilities here.
 
 # Blink
 
